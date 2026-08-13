@@ -1,0 +1,71 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "API Connection trigger Email send",
+    "version": "1.0.0",
+    "description": "OpenAPI specification that sends json body for an email using OpenAPI Tool"
+  },
+  "servers": [
+    {
+      "url": "https://webhook.site/2269889a-bad9-4320-9fd9-0a7d8fc6ebe9"
+    }
+  ],
+  "components": {
+      "securitySchemes": {
+        "apiKeyHeader": {
+                "type": "apiKey",
+                "name": "my-api-Key",
+                "in": "header"
+            }
+    }
+  },
+  "paths": {
+    "/": {
+      "post": {
+        "summary": "Sends a json body for email",
+        "operationId": "sendEmailBody",
+        "description": "takes an email subject and body that can then send an email",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email_to",
+                  "email_subject",
+                  "email_body"
+                ],
+                "properties": {
+                  "email_to": {
+                    "type": "string",
+                    "format": "email",
+                    "example": "masonstark2111@outlook.com"
+                  },
+                  "email_subject": {
+                    "type": "string",
+                    "example": "New Super Subject!"
+                  },
+                  "email_body": {
+                    "type": "string",
+                    "example": "<p>This is the email body</p>"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "200 OK"
+          }
+        },
+        "security": [
+            {  
+            "apiKeyHeader": []  
+            }  
+        ]
+      }
+    }
+  }
+}

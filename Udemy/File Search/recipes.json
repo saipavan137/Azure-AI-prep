@@ -1,0 +1,144 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Classic Chocolate Chip Cookies",
+      "category": "Cookies",
+      "prepTime": "15 minutes",
+      "cookTime": "12 minutes",
+      "servings": 24,
+      "ingredients": [
+        "2 1/4 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp salt",
+        "1 cup butter, softened",
+        "3/4 cup granulated sugar",
+        "3/4 cup packed brown sugar",
+        "2 large eggs",
+        "2 tsp vanilla extract",
+        "2 cups chocolate chips"
+      ],
+      "instructions": [
+        "Preheat oven to 375°F (190°C).",
+        "Mix flour, baking soda, and salt in a bowl.",
+        "Beat butter and sugars until creamy.",
+        "Add eggs and vanilla, beat well.",
+        "Gradually blend in flour mixture.",
+        "Stir in chocolate chips.",
+        "Drop rounded tablespoons onto ungreased baking sheets.",
+        "Bake 9-11 minutes or until golden brown."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Soft Dinner Rolls",
+      "category": "Breads",
+      "prepTime": "20 minutes",
+      "cookTime": "20 minutes",
+      "servings": 12,
+      "ingredients": [
+        "3 1/2 cups bread flour",
+        "2 1/4 tsp active dry yeast",
+        "1 cup warm milk",
+        "1/4 cup granulated sugar",
+        "1 tsp salt",
+        "1/4 cup unsalted butter, softened",
+        "1 large egg"
+      ],
+      "instructions": [
+        "Bloom yeast in warm milk with a pinch of sugar for 5 minutes.",
+        "Mix flour, remaining sugar, and salt in a large bowl.",
+        "Add yeast mixture, butter, and egg. Knead until smooth.",
+        "Cover and let dough rise until doubled, about 1 hour.",
+        "Divide into 12 pieces and shape into rolls.",
+        "Place in a greased pan and let rise 30 minutes.",
+        "Bake at 375°F (190°C) for 18-20 minutes until golden."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Fudgy Chocolate Brownies",
+      "category": "Brownies",
+      "prepTime": "15 minutes",
+      "cookTime": "30 minutes",
+      "servings": 16,
+      "ingredients": [
+        "1 cup unsalted butter, melted",
+        "2 cups granulated sugar",
+        "4 large eggs",
+        "1 tsp vanilla extract",
+        "1 cup unsweetened cocoa powder",
+        "1 cup all-purpose flour",
+        "1/2 tsp salt",
+        "1 cup chocolate chunks"
+      ],
+      "instructions": [
+        "Preheat oven to 350°F (175°C) and line an 8x8 pan.",
+        "Whisk melted butter and sugar until glossy.",
+        "Add eggs and vanilla and whisk until combined.",
+        "Fold in cocoa powder, flour, and salt.",
+        "Stir in chocolate chunks.",
+        "Spread batter in pan and bake 28-32 minutes.",
+        "Cool completely before cutting into squares."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Vanilla Butter Cake",
+      "category": "Cakes",
+      "prepTime": "20 minutes",
+      "cookTime": "35 minutes",
+      "servings": 10,
+      "ingredients": [
+        "2 1/2 cups all-purpose flour",
+        "2 tsp baking powder",
+        "1/2 tsp salt",
+        "1 cup unsalted butter, softened",
+        "1 3/4 cups granulated sugar",
+        "4 large eggs",
+        "1 tbsp vanilla extract",
+        "1 cup whole milk"
+      ],
+      "instructions": [
+        "Preheat oven to 350°F (175°C) and grease two 8-inch pans.",
+        "Whisk flour, baking powder, and salt together.",
+        "Cream butter and sugar until light and fluffy.",
+        "Beat in eggs one at a time, then vanilla.",
+        "Add dry ingredients alternately with milk.",
+        "Divide batter between pans and smooth tops.",
+        "Bake 30-35 minutes until a toothpick comes out clean.",
+        "Cool, then frost as desired."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Cinnamon Swirl Banana Bread",
+      "category": "Breads",
+      "prepTime": "10 minutes",
+      "cookTime": "55 minutes",
+      "servings": 8,
+      "ingredients": [
+        "2 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1/2 tsp salt",
+        "3 ripe bananas, mashed",
+        "1/2 cup melted butter",
+        "3/4 cup brown sugar",
+        "2 large eggs",
+        "1 tsp vanilla extract",
+        "1 tsp cinnamon",
+        "2 tbsp granulated sugar"
+      ],
+      "instructions": [
+        "Preheat oven to 350°F (175°C) and grease a loaf pan.",
+        "Mix flour, baking soda, and salt in a bowl.",
+        "Whisk bananas, melted butter, brown sugar, eggs, and vanilla.",
+        "Fold dry ingredients into wet ingredients until just combined.",
+        "Mix cinnamon and granulated sugar for swirl.",
+        "Pour half batter into pan, sprinkle half swirl mix, repeat.",
+        "Bake 50-55 minutes until a toothpick comes out clean.",
+        "Cool in pan 10 minutes, then transfer to a rack."
+      ]
+    }
+  ]
+}

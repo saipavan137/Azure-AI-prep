@@ -1,0 +1,5 @@
+# Azure AI Projects SDK (Foundry SDK)
+azure-ai-projects
+azure-identity
+openai>=1.0.0
+python-dotenv
